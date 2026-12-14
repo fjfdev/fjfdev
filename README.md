@@ -31,6 +31,6 @@ Passionate about being involved in the company daily activities and be fully par
 [![](https://img.shields.io/badge/AWS-ff9900?style=for-the-badge&logo=amazon-aws&logoColor=white&labelColor=000000)]()
 
 ## Contact me
-[![](https://img.shields.io/badge/fjfdev.com-82BC23?style=for-the-badge&logo=safari&logoColor=white&labelColor=000000)](fjfdev.com)
+[![](https://img.shields.io/badge/fjfdev.com-6a329f?style=for-the-badge&logo=safari&logoColor=white&labelColor=000000)](fjfdev.com)
 [![](https://img.shields.io/badge/info@fjfdev.com-82BC23?style=for-the-badge&logo=mail.ru&logoColor=white&labelColor=000000)](mailto:info@fjfdev.com)
 [![](https://img.shields.io/badge/Linkedin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000)](https://www.linkedin.com/in/fcojavierfernandezr/)
