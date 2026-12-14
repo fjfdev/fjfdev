@@ -1,17 +1,14 @@
 ### Hi there 👋
 
-I am a **software engineer** with 6+ years of experience in sofware development. My main activity has been focused on **web development** in their different areas.
+I am a senior Javascript Engineer with +12 years of experience in web software development, a proven ability to take responsibilities, ownership, and a strong background in the full cycle of web development, mostly focused in health and fintech industry involving both technical and non-technical aspects. 
 
-Since web development is growing so fast, I have enforced myself to been equiped with skills for jumping from one context to another and be ready for embracing changes when they come.
-
-I love building software with a devops mindset in a context of innovation, following best practices and taking care about technology.
+Passionate about being involved in the company daily activities and be fully part of it. Highly responsible and looking forward to contribute to the success of the company in an environment of commitment, dedication and good practices. Experienced and willing to be better in leading and mentoring people inside a team.
 
 ## Main Tech skills
 
 [![](https://img.shields.io/badge/Javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white&labelColor=000000)]()
 [![](https://img.shields.io/badge/Typescript-007ACC?style=for-the-badge&logo=typescript&logoColor=white&labelColor=000000)]()
 [![](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white&labelColor=000000)]()
-[![](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white&labelColor=000000)]()
 [![](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white&labelColor=000000)]()
 [![](https://img.shields.io/badge/CSS-F43059?style=for-the-badge&logo=css3&logoColor=white&labelColor=000000)]()
 [![](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=000000)]()
@@ -31,7 +28,6 @@ I love building software with a devops mindset in a context of innovation, follo
 </br>
 
 [![](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=000000)]()
-[![](https://img.shields.io/badge/Rancher-0075A8?style=for-the-badge&logo=rancher&logoColor=white&labelColor=000000)]()
 [![](https://img.shields.io/badge/AWS-ff9900?style=for-the-badge&logo=amazon-aws&logoColor=white&labelColor=000000)]()
 
 ## Contact me
